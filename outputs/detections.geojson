@@ -1,0 +1,359 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2712533,
+          13.0821011
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "object_class": "person",
+        "confidence": 0.91,
+        "bbox_x1": 585.6,
+        "bbox_y1": 433.6,
+        "bbox_x2": 604.8,
+        "bbox_y2": 462.4,
+        "coord_quality": "approximate",
+        "zone_id": "Z33",
+        "risk_category": "High",
+        "priority_score": 63.0,
+        "source": "SIMULATED",
+        "timestamp_utc": "2026-12-01T04:05:21+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2714378,
+          13.0820113
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "object_class": "person",
+        "confidence": 0.88,
+        "bbox_x1": 624.0,
+        "bbox_y1": 452.8,
+        "bbox_x2": 643.2,
+        "bbox_y2": 481.6,
+        "coord_quality": "approximate",
+        "zone_id": "Z33",
+        "risk_category": "High",
+        "priority_score": 63.0,
+        "source": "SIMULATED",
+        "timestamp_utc": "2026-12-01T04:05:21+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2713456,
+          13.0818616
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "object_class": "person",
+        "confidence": 0.84,
+        "bbox_x1": 604.8,
+        "bbox_y1": 484.8,
+        "bbox_x2": 624.0,
+        "bbox_y2": 513.6,
+        "coord_quality": "approximate",
+        "zone_id": "Z43",
+        "risk_category": "High",
+        "priority_score": 56.1,
+        "source": "SIMULATED",
+        "timestamp_utc": "2026-12-01T04:05:21+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2697778,
+          13.0823407
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "object_class": "person",
+        "confidence": 0.8,
+        "bbox_x1": 278.4,
+        "bbox_y1": 382.4,
+        "bbox_x2": 297.6,
+        "bbox_y2": 411.2,
+        "coord_quality": "approximate",
+        "zone_id": "Z32",
+        "risk_category": "High",
+        "priority_score": 64.7,
+        "source": "SIMULATED",
+        "timestamp_utc": "2026-12-01T04:05:21+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2699161,
+          13.0822209
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "object_class": "person",
+        "confidence": 0.77,
+        "bbox_x1": 307.2,
+        "bbox_y1": 408.0,
+        "bbox_x2": 326.4,
+        "bbox_y2": 436.8,
+        "coord_quality": "approximate",
+        "zone_id": "Z32",
+        "risk_category": "High",
+        "priority_score": 64.7,
+        "source": "SIMULATED",
+        "timestamp_utc": "2026-12-01T04:05:21+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2721756,
+          13.0832989
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "object_class": "person",
+        "confidence": 0.86,
+        "bbox_x1": 777.6,
+        "bbox_y1": 177.6,
+        "bbox_x2": 796.8,
+        "bbox_y2": 206.4,
+        "coord_quality": "approximate",
+        "zone_id": "Z24",
+        "risk_category": "Medium",
+        "priority_score": 31.7,
+        "source": "SIMULATED",
+        "timestamp_utc": "2026-12-01T04:05:21+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2690861,
+          13.0834486
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "object_class": "person",
+        "confidence": 0.72,
+        "bbox_x1": 134.4,
+        "bbox_y1": 145.6,
+        "bbox_x2": 153.6,
+        "bbox_y2": 174.4,
+        "coord_quality": "approximate",
+        "zone_id": "Z21",
+        "risk_category": "Low",
+        "priority_score": 18.0,
+        "source": "SIMULATED",
+        "timestamp_utc": "2026-12-01T04:05:21+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2704694,
+          13.0817418
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "object_class": "car",
+        "confidence": 0.93,
+        "bbox_x1": 403.2,
+        "bbox_y1": 510.4,
+        "bbox_x2": 460.8,
+        "bbox_y2": 539.2,
+        "coord_quality": "approximate",
+        "zone_id": "Z42",
+        "risk_category": "Medium",
+        "priority_score": 44.3,
+        "source": "SIMULATED",
+        "timestamp_utc": "2026-12-01T04:05:21+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709306,
+          13.0824605
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "object_class": "car",
+        "confidence": 0.89,
+        "bbox_x1": 499.2,
+        "bbox_y1": 356.8,
+        "bbox_x2": 556.8,
+        "bbox_y2": 385.6,
+        "coord_quality": "approximate",
+        "zone_id": "Z33",
+        "risk_category": "High",
+        "priority_score": 63.0,
+        "source": "SIMULATED",
+        "timestamp_utc": "2026-12-01T04:05:21+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2719911,
+          13.0823407
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "object_class": "truck",
+        "confidence": 0.85,
+        "bbox_x1": 705.6,
+        "bbox_y1": 377.6,
+        "bbox_x2": 792.0,
+        "bbox_y2": 416.0,
+        "coord_quality": "approximate",
+        "zone_id": "Z34",
+        "risk_category": "Medium",
+        "priority_score": 42.2,
+        "source": "SIMULATED",
+        "timestamp_utc": "2026-12-01T04:05:21+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2695472,
+          13.0828497
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "object_class": "bus",
+        "confidence": 0.9,
+        "bbox_x1": 187.2,
+        "bbox_y1": 268.8,
+        "bbox_x2": 292.8,
+        "bbox_y2": 307.2,
+        "coord_quality": "approximate",
+        "zone_id": "Z22",
+        "risk_category": "Low",
+        "priority_score": 5.8,
+        "source": "SIMULATED",
+        "timestamp_utc": "2026-12-01T04:05:21+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2716222,
+          13.0835983
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "object_class": "car",
+        "confidence": 0.87,
+        "bbox_x1": 643.2,
+        "bbox_y1": 113.6,
+        "bbox_x2": 700.8,
+        "bbox_y2": 142.4,
+        "coord_quality": "approximate",
+        "zone_id": "Z13",
+        "risk_category": "Low",
+        "priority_score": 3.3,
+        "source": "SIMULATED",
+        "timestamp_utc": "2026-12-01T04:05:21+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2702389,
+          13.0821011
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "object_class": "motorcycle",
+        "confidence": 0.69,
+        "bbox_x1": 369.6,
+        "bbox_y1": 435.2,
+        "bbox_x2": 398.4,
+        "bbox_y2": 460.8,
+        "coord_quality": "approximate",
+        "zone_id": "Z32",
+        "risk_category": "High",
+        "priority_score": 64.7,
+        "source": "SIMULATED",
+        "timestamp_utc": "2026-12-01T04:05:21+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707,
+          13.0815023
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "object_class": "boat",
+        "confidence": 0.78,
+        "bbox_x1": 441.6,
+        "bbox_y1": 563.2,
+        "bbox_x2": 518.4,
+        "bbox_y2": 588.8,
+        "coord_quality": "approximate",
+        "zone_id": "Z43",
+        "risk_category": "High",
+        "priority_score": 56.1,
+        "source": "SIMULATED",
+        "timestamp_utc": "2026-12-01T04:05:21+00:00"
+      }
+    }
+  ],
+  "properties": {
+    "coordinate_note": "Coordinates are APPROXIMATE: derived from the user-supplied centre point and estimated ground footprint assuming a nadir, north-up image. Not validated against ground truth; no accuracy figure is claimed.",
+    "contains_simulated_detections": true
+  }
+}

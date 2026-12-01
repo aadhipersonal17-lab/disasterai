@@ -1,0 +1,9 @@
+streamlit>=1.40
+streamlit-folium>=0.20
+folium>=0.16
+plotly>=5.20
+pandas>=2.0
+numpy>=1.24
+opencv-python-headless>=4.8
+Pillow>=10.0
+# Real YOLO detection is OPTIONAL: pip install -r requirements-yolo.txt  (use Python 3.10-3.12)
